@@ -167,9 +167,10 @@ DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:FR · Lignes d’Azur strike
 LOCATION:Trams and buses
-DESCRIPTION:confirmed — The feed changed after the official review. Check
-  the linked notice.\nhttps://www.lignesdazur.com/actualites/mouvement-soci
- al-adaptations-du-reseau-les-jeudi-31-decembre-et-vendredi-1er-janvier/
+DESCRIPTION:confirmed — Trams run a Sunday timetable and many buses a Sat
+ urday one. Lines 22\, 52\, 59\, 68\, 69 and EXP4 change from 07:00 to 08:0
+ 0 and 16:00 to 17:00.\nhttps://www.lignesdazur.com/actualites/mouvement-so
+ cial-adaptations-du-reseau-les-jeudi-31-decembre-et-vendredi-1er-janvier/
 URL:https://www.lignesdazur.com/actualites/mouvement-social-adaptations-du-
  reseau-les-jeudi-31-decembre-et-vendredi-1er-janvier/
 TRANSP:TRANSPARENT

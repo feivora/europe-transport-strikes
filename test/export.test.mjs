@@ -173,6 +173,7 @@ test('a revised end date cannot retain the old verified date range',()=>{
   const r=compileTest(db,{from:'2027-01-03',to:'2027-01-04'}).rows[0]
   assert.equal(r.end_date,'2027-01-05')
   assert.equal(r.source_check,'changed')
+  assert.equal(r.summary,'Dates now 2027-01-03 to 2027-01-05, previously 2027-01-03 to 2027-01-04. Check the official notice for service details.')
 })
 test('a partial-day revision cannot silently turn into a full-day notice',()=>{
   const r=compileTest(initial,{from:'2027-01-03',to:'2027-01-03'}).rows[0]

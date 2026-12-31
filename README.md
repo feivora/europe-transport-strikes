@@ -2,6 +2,12 @@
 
 CSV, JSON and calendar files of strikes on selected European trains, flights and city transport. Free to use in travel tools. Every entry links to the official notice.
 
+<!-- snapshot -->
+**24 entries in 5 countries** (France, Italy, Portugal, Spain, UK) as of 2026-12-31. Collection started on 25 December 2026. **This is not a complete list.**
+<!-- /snapshot -->
+
+Dates and status of listed strikes refresh twice a day. New strikes are added by hand after we check the official page.
+
 <!-- freshness -->
 Last strike check: **31 Dec 2026, 09:03 UTC**
 <!-- /freshness -->
@@ -30,7 +36,7 @@ Check with the operator before you travel.
 
 - **Lyon · TCL** — Intermittent gaps include noon to 14:00 on line A. Line C repairs are separate.
 - **Portugal · easyJet** — Cabin crew action spans five days. Minimum flights include routes serving Madeira.
-- **Nice · Lignes d’Azur** — The feed changed after the official review. Check the linked notice.
+- **Nice · Lignes d’Azur** — Trams run a Sunday timetable and many buses a Saturday one. Lines 22, 52, 59, 68, 69 and EXP4 change from 07:00 to 08:00 and 16:00 to 17:00.
 - **UK · TransPennine Express** — Fewer trains run between Edinburgh and Manchester Airport. Services to Preston and Carlisle are limited.
 - **Portugal · Comboios de Portugal** — Drivers’ action may affect all CP services. The operator also flags spillover on adjacent days.
 
@@ -90,13 +96,17 @@ One row covers one action window and geographic scope. Separate dates or time zo
 
 An **announced** call may lack local confirmation. **Confirmed** means an official notice describes the action. Neither predicts a particular cancellation. **Suspended**, **postponed** and **cancelled** dates are inactive. **Ended** means the window has passed, without implying how much service was lost.
 
-CSV lists use semicolons. JSON lists are arrays. The [schema](data/schema.json) defines every field, including the earliest snapshot date. The calendar uses local dates or UTC instants. Open-ended tower strikes have start markers. Madrid's recurring stoppages use local time.
+CSV lists use semicolons. JSON lists are arrays. The [schema](data/schema.json) defines every field, including the earliest snapshot date. The calendar uses local dates or UTC instants. Open-ended tower strikes have start markers. Madrid's recurring stoppages use local time and take one calendar event per time slot, so the calendar has more events than the table has rows.
 
 ## Coverage and updates
 
-<!-- snapshot -->
-**24 entries · 5 countries · 2026-12-31 UTC**
-<!-- /snapshot -->
+### How entries are chosen
+
+We start from the strike notices we already track for travelers. A strike is listed when it affects passenger trains, flights or city transport and we can open a notice from the operator, a ministry or a regulator. The five countries are simply where strikes in that feed have passed this check since 25 December 2026. They are not a ranking, and we have not searched every operator.
+
+We leave out reports backed only by media or unions, and strikes whose official page we could not open. Both go to the [review list](excluded.csv) with the reason.
+
+### What is covered now
 
 The chart starts on the feed date and runs through eight full Monday–Sunday weeks. Each bar covers the local dates in view. Filled bars include announced and confirmed calls. Crossed outlines show suspended calls. The table previews up to five scheduled entries with end dates.
 
@@ -106,11 +116,15 @@ The chart starts on the feed date and runs through eight full Monday–Sunday we
 - **United Kingdom** — TransPennine Express and London Underground.
 - **Italy** — selected national calls, RFI and ENAV. City participation can vary.
 
-Coverage is partial. Germany, Belgium, Ireland and many operators in the listed countries are absent. **A missing entry does not imply normal service.** Holiday timetables, works, accidents and unsupported reports are excluded.
+Germany, Belgium, Ireland and many operators in the listed countries are absent. **A missing entry does not imply normal service.** Holiday timetables, works, accidents and unsupported reports are excluded.
 
-A [scheduled job](.github/workflows/update.yml) reads our [notice feed](https://esim.feivora.com/api/notice) twice a day, at about 06:17 and 18:17 UTC. Date and status changes to listed strikes arrive that way. New strikes wait in the [review list](excluded.csv) until the official page has been opened and checked, so they can appear later. If no strike notice has been checked for more than three days, a warning appears at the top of this page.
+A [scheduled job](.github/workflows/update.yml) reads our [notice feed](https://esim.feivora.com/api/notice) at about 06:17 and 18:17 UTC. It only updates strikes already listed. New ones wait in the [review list](excluded.csv) for a manual check, so they can appear later. Ended strikes stay in the files. There is no history before 25 December 2026. If no strike notice has been checked for more than three days, a warning appears at the top of this page.
 
 Built with help from Claude Code and Codex, which also helped read the official notices. Rolling pages can change. See [sources and methods](SOURCES.md) or [report a correction](CONTRIBUTING.md).
+
+## Credit and licenses
+
+Credit the data as: *European transport strikes, Feivora eSIM, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)*, with a link to this repository, the date of the data and any changes you made.
 
 [Data and chart](LICENSE-DATA) · CC BY 4.0 for our contributions. [Code](LICENSE) · MIT.
 
