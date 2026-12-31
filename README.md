@@ -9,7 +9,7 @@ CSV, JSON and calendar files of strikes on selected European trains, flights and
 Dates and status of listed strikes refresh twice a day. New strikes are added by hand after we check the official page.
 
 <!-- freshness -->
-Last strike check: **31 Dec 2026, 09:03 UTC**
+Last strike check: **31 Dec 2026, 16:34 UTC**
 <!-- /freshness -->
 
 <img src="chart.svg" width="590" alt="European transport strike dates by place and service. Filled bars show scheduled strikes and crossed outlines show suspensions. Strikes without an end date are omitted.">
