@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this dataset with the snapshot date from the JSON file."
+type: dataset
+title: European transport strikes
+authors:
+  - name: Feivora eSIM
+repository-code: "https://github.com/feivora/europe-transport-strikes"
+url: "https://esim.feivora.com/en/europe-strike-calendar/"
+license: CC-BY-4.0
+keywords:
+  - transport
+  - strikes
+  - Europe
+  - rail
+  - aviation

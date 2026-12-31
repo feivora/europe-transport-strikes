@@ -1,0 +1,14 @@
+id,first_seen,feed_start_date,source_check,reason,references
+barcelona-plane-2027-01-01,2026-12-25,2027-01-01,unverified,Barcelona airport security: conditional action reported by media.,
+barcelona-plane-2027-01-05,2026-12-25,2027-01-05,unverified,Barcelona airport security: conditional action reported by media.,
+brussels-plane-2026-12-22,2026-12-25,2026-12-22,unverified,Belgian air traffic control: unofficial report without a definite strike date.,
+charleroi-police,2026-12-25,2026-12-22,unverified,"Charleroi airport police action: media reports, no official strike confirmation.",www.lalibre.be#f6500140fb715ba5
+ligne-l-strike,2026-12-26,2027-01-04,unverified,"Paris Line L: media reports of a union call, no operator notice found.",
+lisbon-metro-2026-12-31,2026-12-25,2026-12-31,unreachable,Lisbon Metro page could not be reopened for review.,www.metrolisboa.pt#d9f1b2306d458107
+lisbon-metro-nye-night,2026-12-29,2026-12-31,unreachable,Lisbon Metro page could not be reopened for review.,www.metrolisboa.pt#d9f1b2306d458107
+lyon-metro-jan,2026-12-29,2027-01-04,unverified,Lyon January extension: conflicting reports without a confirmed operator schedule.,https://www.tcl.fr/information-voyageurs-mouvement-social
+off-forbes.es,2026-12-25,,unverified,"Barcelona airport security, December: withdrawal reported by media without an official notice.",forbes.es#d0a58452d7535845
+off-www.thejournal.ie,2026-12-25,,unverified,"Aer Lingus, December stoppages: media report of suspension, no official notice found.",www.thejournal.ie#73083fad3e6a540d
+porto-metro-2026-12-31,2026-12-25,2026-12-31,unreachable,Metro do Porto returned HTTP 500. No independent official confirmation found.,https://www.metrodoporto.pt/pages/630?news_id=667
+porto-metro-2027-01-02,2026-12-25,2027-01-02,unreachable,Metro do Porto returned HTTP 500. No independent official confirmation found.,https://www.metrodoporto.pt/pages/630?news_id=667
+spain-bus-strike,2026-12-29,,unverified,"Spanish road transport: unions and media, no official confirmation.",fsc.ccoo.es#94dde0578ab43ecc; www.fesmcugt.org#58d27f069e00aae3

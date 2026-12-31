@@ -1,0 +1,110 @@
+{
+  "mad": {
+    "url": "https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-servicios-minimos/2026/60_26-12-11%20--Resoluci%C3%B3n%20OUTSMART%20-SATE-MAD_vi.pdf",
+    "publisher": "Ministerio de Transportes y Movilidad Sostenible",
+    "kind": "government",
+    "evidence": true
+  },
+  "towers": {
+    "url": "https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-servicios-minimos/56_26-12-01--resolucion_huelga_saerco_vi.pdf",
+    "publisher": "Ministerio de Transportes y Movilidad Sostenible",
+    "kind": "government",
+    "evidence": true
+  },
+  "easy": {
+    "url": "https://www.dgert.gov.pt/wp-content/uploads/2026/12/Despacho_conjunto-81_2026_-EasyJet_SNPVAC.pdf",
+    "publisher": "DGERT",
+    "kind": "government",
+    "evidence": true
+  },
+  "ground": {
+    "url": "https://www.dgert.gov.pt/despacho-sm-n-o-83-24-12-sitava_ryanair-e-groundlink-greve-27-e-28-de-dezembro-de-2026",
+    "publisher": "DGERT",
+    "kind": "government",
+    "evidence": true
+  },
+  "lisbon": {
+    "url": "https://www.metrolisboa.pt/2026/12/29/servico-minimos-greve-31-de-dezembro/",
+    "publisher": "Metropolitano de Lisboa",
+    "kind": "operator",
+    "evidence": true
+  },
+  "lisbon_old": {
+    "url": "https://www.metrolisboa.pt/2026/12/17/greve-31-de-dezembro/",
+    "publisher": "Metropolitano de Lisboa",
+    "kind": "operator",
+    "evidence": false
+  },
+  "porto": {
+    "url": "https://www.metrodoporto.pt/pages/630?news_id=667",
+    "publisher": "Metro do Porto",
+    "kind": "operator",
+    "evidence": false
+  },
+  "lyon": {
+    "url": "https://www.tcl.fr/information-voyageurs-mouvement-social",
+    "publisher": "TCL",
+    "kind": "operator",
+    "evidence": true
+  },
+  "tpe": {
+    "url": "https://www.tpexpress.co.uk/travel-updates/strike-action",
+    "publisher": "TransPennine Express",
+    "kind": "operator",
+    "evidence": true
+  },
+  "tfl": {
+    "url": "https://tfl.gov.uk/status-updates/strikes",
+    "publisher": "Transport for London",
+    "kind": "operator",
+    "evidence": true
+  },
+  "it1": {
+    "url": "https://scioperi.mit.gov.it/scioperi",
+    "publisher": "Ministero delle infrastrutture e dei trasporti",
+    "kind": "government",
+    "evidence": true
+  },
+  "cgsse": {
+    "url": "https://cgsse.it/calendario-scioperi?data_inizio=2027-01-01&data_fine=2027-01-31&attivo=1",
+    "publisher": "Commissione di garanzia dello sciopero",
+    "kind": "regulator",
+    "evidence": true
+  },
+  "trains": {
+    "url": "https://www.trenitalia.com/it/informazioni/treni-garantiti-incasodisciopero.html",
+    "publisher": "Trenitalia",
+    "kind": "operator",
+    "evidence": false
+  },
+  "enac": {
+    "url": "https://www.enac.gov.it/trasporto-aereo/diritto-alla-mobilita/scioperi-nel-trasporto-aereo/voli-garantiti/",
+    "publisher": "ENAC",
+    "kind": "regulator",
+    "evidence": false
+  },
+  "easy_web": {
+    "url": "https://www.dgert.gov.pt/despacho-sm-n-o-81-21-12-snpvac_easyjet-greve-30-e-31-de-dezembro-de-2026-e-1-2-e-3-de-janeiro-de-2027",
+    "publisher": "DGERT",
+    "kind": "government",
+    "evidence": true
+  },
+  "cp": {
+    "url": "https://www.cp.pt/pt/detalhe-aviso/greve-17dezembro-1janeiro",
+    "publisher": "Comboios de Portugal",
+    "kind": "operator",
+    "evidence": true
+  },
+  "nice": {
+    "url": "https://www.lignesdazur.com/actualites/mouvement-social-adaptations-du-reseau-les-jeudi-31-decembre-et-vendredi-1er-janvier/",
+    "publisher": "Lignes d’Azur",
+    "kind": "operator",
+    "evidence": true
+  },
+  "ground_pdf": {
+    "url": "https://www.dgert.gov.pt/wp-content/uploads/2026/12/Despacho_Conjunto-83_2026-Ryanair_Groundlink_SITAVA_signed.pdf",
+    "publisher": "DGERT",
+    "kind": "government",
+    "evidence": true
+  }
+}

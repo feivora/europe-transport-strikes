@@ -1,0 +1,389 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Feivora//European transport strikes//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:DAYLIGHT
+DTSTART:19960331T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:19961027T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:es-saerco-canaries@esim.feivora.com
+DTSTAMP:20261231T090300Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+SUMMARY:[open-ended] ES · SAERCO strike
+LOCATION:Fuerteventura\, Lanzarote and La Palma
+DESCRIPTION:confirmed — Tower controllers at three island airports. El Hi
+ erro is outside this order.\nhttps://cdn.transportes.gob.es/portal-web-tra
+ nsportes/aereo/huelga-servicios-minimos/56_26-12-01--resolucion_huelga_sae
+ rco_vi.pdf
+URL:https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-serv
+ icios-minimos/56_26-12-01--resolucion_huelga_saerco_vi.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:es-saerco-mainland@esim.feivora.com
+DTSTAMP:20261231T090300Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+SUMMARY:[open-ended] ES · SAERCO strike
+LOCATION:Mainland Spain
+DESCRIPTION:confirmed — Tower controllers at five airports. The Madrid si
+ te is Cuatro Vientos.\nhttps://cdn.transportes.gob.es/portal-web-transport
+ es/aereo/huelga-servicios-minimos/56_26-12-01--resolucion_huelga_saerco_vi
+ .pdf
+URL:https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-serv
+ icios-minimos/56_26-12-01--resolucion_huelga_saerco_vi.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:es-mad-outsmart-6@esim.feivora.com
+DTSTAMP:20261231T090300Z
+DTSTART;TZID=Europe/Madrid:20261211T060000
+DTEND;TZID=Europe/Madrid:20261211T070000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TH,FR,SA,SU
+SUMMARY:[open-ended] ES · OUTSMART strike
+LOCATION:Madrid–Barajas Airport
+DESCRIPTION:confirmed — Baggage system maintenance crews stop on Mon and 
+ Thu–Sun\, 06:00–07:00\, 14:00–15:00 and 22:00–23:00.\nhttps://cdn.
+ transportes.gob.es/portal-web-transportes/aereo/huelga-servicios-minimos/2
+ 026/60_26-12-11%20--Resoluci%C3%B3n%20OUTSMART%20-SATE-MAD_vi.pdf
+URL:https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-serv
+ icios-minimos/2026/60_26-12-11%20--Resoluci%C3%B3n%20OUTSMART%20-SATE-MAD_
+ vi.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:es-mad-outsmart-14@esim.feivora.com
+DTSTAMP:20261231T090300Z
+DTSTART;TZID=Europe/Madrid:20261211T140000
+DTEND;TZID=Europe/Madrid:20261211T150000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TH,FR,SA,SU
+SUMMARY:[open-ended] ES · OUTSMART strike
+LOCATION:Madrid–Barajas Airport
+DESCRIPTION:confirmed — Baggage system maintenance crews stop on Mon and 
+ Thu–Sun\, 06:00–07:00\, 14:00–15:00 and 22:00–23:00.\nhttps://cdn.
+ transportes.gob.es/portal-web-transportes/aereo/huelga-servicios-minimos/2
+ 026/60_26-12-11%20--Resoluci%C3%B3n%20OUTSMART%20-SATE-MAD_vi.pdf
+URL:https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-serv
+ icios-minimos/2026/60_26-12-11%20--Resoluci%C3%B3n%20OUTSMART%20-SATE-MAD_
+ vi.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:es-mad-outsmart-22@esim.feivora.com
+DTSTAMP:20261231T090300Z
+DTSTART;TZID=Europe/Madrid:20261211T220000
+DTEND;TZID=Europe/Madrid:20261211T230000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TH,FR,SA,SU
+SUMMARY:[open-ended] ES · OUTSMART strike
+LOCATION:Madrid–Barajas Airport
+DESCRIPTION:confirmed — Baggage system maintenance crews stop on Mon and 
+ Thu–Sun\, 06:00–07:00\, 14:00–15:00 and 22:00–23:00.\nhttps://cdn.
+ transportes.gob.es/portal-web-transportes/aereo/huelga-servicios-minimos/2
+ 026/60_26-12-11%20--Resoluci%C3%B3n%20OUTSMART%20-SATE-MAD_vi.pdf
+URL:https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-serv
+ icios-minimos/2026/60_26-12-11%20--Resoluci%C3%B3n%20OUTSMART%20-SATE-MAD_
+ vi.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:gb-tpe-dec27@esim.feivora.com
+DTSTAMP:20261231T090300Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:GB · TransPennine Express strike
+LOCATION:TransPennine Express network
+DESCRIPTION:ended — The operator lists 27 December among the conductor st
+ rike dates.\nhttps://www.tpexpress.co.uk/travel-updates/strike-action
+URL:https://www.tpexpress.co.uk/travel-updates/strike-action
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-groundlink@esim.feivora.com
+DTSTAMP:20261231T090300Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261229
+SUMMARY:PT · Ryanair and Groundlink strike
+LOCATION:Portugal
+DESCRIPTION:ended — Ground staff called a two-day stoppage. A minimum fli
+ ght schedule applied.\nhttps://www.dgert.gov.pt/despacho-sm-n-o-83-24-12-s
+ itava_ryanair-e-groundlink-greve-27-e-28-de-dezembro-de-2026
+URL:https://www.dgert.gov.pt/despacho-sm-n-o-83-24-12-sitava_ryanair-e-grou
+ ndlink-greve-27-e-28-de-dezembro-de-2026
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-lyon-metro@esim.feivora.com
+DTSTAMP:20261231T090300Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20270101
+SUMMARY:FR · TCL strike
+LOCATION:Metro and funiculars
+DESCRIPTION:confirmed — Intermittent gaps include noon to 14:00 on line A
+ . Line C repairs are separate.\nhttps://www.tcl.fr/information-voyageurs-m
+ ouvement-social
+URL:https://www.tcl.fr/information-voyageurs-mouvement-social
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-easyjet@esim.feivora.com
+DTSTAMP:20261231T090300Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20270104
+SUMMARY:PT · easyJet strike
+LOCATION:Portugal
+DESCRIPTION:confirmed — Cabin crew action spans five days. Minimum flight
+ s include routes serving Madeira.\nhttps://www.dgert.gov.pt/wp-content/upl
+ oads/2026/12/Despacho_conjunto-81_2026_-EasyJet_SNPVAC.pdf
+URL:https://www.dgert.gov.pt/wp-content/uploads/2026/12/Despacho_conjunto-8
+ 1_2026_-EasyJet_SNPVAC.pdf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-nice-transit@esim.feivora.com
+DTSTAMP:20261231T090300Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:FR · Lignes d’Azur strike
+LOCATION:Trams and buses
+DESCRIPTION:confirmed — The feed changed after the official review. Check
+  the linked notice.\nhttps://www.lignesdazur.com/actualites/mouvement-soci
+ al-adaptations-du-reseau-les-jeudi-31-decembre-et-vendredi-1er-janvier/
+URL:https://www.lignesdazur.com/actualites/mouvement-social-adaptations-du-
+ reseau-les-jeudi-31-decembre-et-vendredi-1er-janvier/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:gb-piccadilly-district@esim.feivora.com
+DTSTAMP:20261231T090300Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:[suspended] GB · London Underground strike
+LOCATION:Piccadilly and District lines
+DESCRIPTION:suspended — TfL expects the planned overnight service to run.
+ \nhttps://tfl.gov.uk/status-updates/strikes
+URL:https://tfl.gov.uk/status-updates/strikes
+TRANSP:TRANSPARENT
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:gb-tpe-dec31@esim.feivora.com
+DTSTAMP:20261231T090300Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:GB · TransPennine Express strike
+LOCATION:TransPennine Express network
+DESCRIPTION:confirmed — Fewer trains run between Edinburgh and Manchester
+  Airport. Services to Preston and Carlisle are limited.\nhttps://www.tpexp
+ ress.co.uk/travel-updates/strike-action
+URL:https://www.tpexpress.co.uk/travel-updates/strike-action
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-cp-drivers@esim.feivora.com
+DTSTAMP:20261231T090300Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:PT · Comboios de Portugal strike
+LOCATION:Portugal
+DESCRIPTION:confirmed — Drivers’ action may affect all CP services. The
+  operator also flags spillover on adjacent days.\nhttps://www.cp.pt/pt/det
+ alhe-aviso/greve-17dezembro-1janeiro
+URL:https://www.cp.pt/pt/detalhe-aviso/greve-17dezembro-1janeiro
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:gb-tube-january@esim.feivora.com
+DTSTAMP:20261231T090300Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270108
+SUMMARY:[suspended] GB · London Underground strike
+LOCATION:Tube drivers
+DESCRIPTION:suspended — TfL expects its regular timetable during this per
+ iod.\nhttps://tfl.gov.uk/status-updates/strikes
+URL:https://tfl.gov.uk/status-updates/strikes
+TRANSP:TRANSPARENT
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:it-rfi-maintenance@esim.feivora.com
+DTSTAMP:20261231T090300Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:IT · RFI strike
+LOCATION:Italy
+DESCRIPTION:confirmed — A 24-hour call covers infrastructure maintenance 
+ staff.\nhttps://scioperi.mit.gov.it/scioperi
+URL:https://scioperi.mit.gov.it/scioperi
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:it-enav@esim.feivora.com
+DTSTAMP:20261231T090300Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:IT · ENAV strike
+LOCATION:Italy
+DESCRIPTION:confirmed — A national 24-hour call covers air navigation sta
+ ff.\nhttps://scioperi.mit.gov.it/scioperi
+URL:https://scioperi.mit.gov.it/scioperi
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:it-rail-january@esim.feivora.com
+DTSTAMP:20261231T090300Z
+DTSTART:20270119T200000Z
+DTEND:20270120T195900Z
+SUMMARY:IT · Rail operators strike
+LOCATION:Italy
+DESCRIPTION:confirmed — National action covers rail companies across the 
+ overnight period.\nhttps://scioperi.mit.gov.it/scioperi
+URL:https://scioperi.mit.gov.it/scioperi
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:it-local-january@esim.feivora.com
+DTSTAMP:20261231T090300Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:IT · Local public transport strike
+LOCATION:Italy
+DESCRIPTION:announced — The national call covers a full shift. Participat
+ ion by individual city networks is unknown.\nhttps://scioperi.mit.gov.it/s
+ cioperi
+URL:https://scioperi.mit.gov.it/scioperi
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:it-rfi-veneto@esim.feivora.com
+DTSTAMP:20261231T090300Z
+DTSTART:20270122T080100Z
+DTEND:20270122T160000Z
+SUMMARY:IT · RFI strike
+LOCATION:Veneto
+DESCRIPTION:confirmed — Traffic control and office staff are covered by t
+ he regional call.\nhttps://scioperi.mit.gov.it/scioperi
+URL:https://scioperi.mit.gov.it/scioperi
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:it-rail-february@esim.feivora.com
+DTSTAMP:20261231T090300Z
+DTSTART:20270201T080000Z
+DTEND:20270201T160000Z
+SUMMARY:IT · Rail operators strike
+LOCATION:Italy
+DESCRIPTION:confirmed — The rail part of the USB transport action lasts e
+ ight hours.\nhttps://scioperi.mit.gov.it/scioperi
+URL:https://scioperi.mit.gov.it/scioperi
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:it-local-february@esim.feivora.com
+DTSTAMP:20261231T090300Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:IT · Local public transport strike
+LOCATION:Italy
+DESCRIPTION:announced — The four-hour stoppage has locally determined tim
+ es.\nhttps://scioperi.mit.gov.it/scioperi
+URL:https://scioperi.mit.gov.it/scioperi
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:it-air-february@esim.feivora.com
+DTSTAMP:20261231T090300Z
+DTSTART:20270203T090000Z
+DTEND:20270203T130000Z
+SUMMARY:IT · Air transport sector strike
+LOCATION:Italy
+DESCRIPTION:confirmed — The aviation part of the USB transport action las
+ ts four hours.\nhttps://scioperi.mit.gov.it/scioperi
+URL:https://scioperi.mit.gov.it/scioperi
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:it-rfi-rome@esim.feivora.com
+DTSTAMP:20261231T090300Z
+DTSTART:20270212T080100Z
+DTEND:20270212T155900Z
+SUMMARY:IT · RFI strike
+LOCATION:Rome area
+DESCRIPTION:confirmed — The call covers RFI staff managing rail traffic i
+ n the Rome area.\nhttps://scioperi.mit.gov.it/scioperi
+URL:https://scioperi.mit.gov.it/scioperi
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:gb-tube-feb17@esim.feivora.com
+DTSTAMP:20261231T090300Z
+DTSTART:20270217T120000Z
+DTEND:20270218T115900Z
+SUMMARY:GB · London Underground strike
+LOCATION:Tube drivers
+DESCRIPTION:confirmed — A noon start is planned. TfL has not named indivi
+ dual lines in this notice.\nhttps://tfl.gov.uk/status-updates/strikes
+URL:https://tfl.gov.uk/status-updates/strikes
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:gb-tube-feb23@esim.feivora.com
+DTSTAMP:20261231T090300Z
+DTSTART:20270223T120000Z
+DTEND:20270224T115900Z
+SUMMARY:GB · London Underground strike
+LOCATION:Tube drivers
+DESCRIPTION:confirmed — A noon start is planned. TfL has not named indivi
+ dual lines in this notice.\nhttps://tfl.gov.uk/status-updates/strikes
+URL:https://tfl.gov.uk/status-updates/strikes
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:gb-tube-feb25@esim.feivora.com
+DTSTAMP:20261231T090300Z
+DTSTART:20270225T120000Z
+DTEND:20270226T115900Z
+SUMMARY:GB · London Underground strike
+LOCATION:Tube drivers
+DESCRIPTION:confirmed — A noon start is planned. TfL has not named indivi
+ dual lines in this notice.\nhttps://tfl.gov.uk/status-updates/strikes
+URL:https://tfl.gov.uk/status-updates/strikes
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

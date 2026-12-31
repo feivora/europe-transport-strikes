@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1950" viewBox="0 0 1600 1950" role="img" aria-labelledby="title desc" font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<title id="title">Two London Tube strikes suspended</title>
+<desc id="desc">European transport strikes, 31 Dec 2026 – 28 Feb 2027. Each row shows local dates. Filled bars are scheduled. Crossed outlines are suspended. Strikes without an end date are omitted.</desc>
+<rect x="0" y="0" width="1600" height="1950" fill="#faf9f5"/>
+<rect x="44" y="40" width="72" height="12" fill="#a34025"/>
+<text x="138" y="64" font-size="48" fill="#192e38" font-weight="700" text-anchor="start">TRANSPORT STRIKES</text>
+<text x="1556" y="64" font-size="51" fill="#465a62" font-weight="400" text-anchor="end">31 Dec 2026 – 28 Feb 2027</text>
+<text x="40" y="170" font-size="85" fill="#192e38" font-weight="700" text-anchor="start" letter-spacing="-2">Two London Tube strikes suspended</text>
+<rect x="46" y="215" width="65" height="40" fill="#15536c"/>
+<text x="139" y="253" font-size="54" fill="#15536c" font-weight="400" text-anchor="start">Scheduled</text>
+<rect x="510" y="217" width="61" height="36" fill="none" stroke="#a34025" stroke-width="5"/><path d="M500 261L581 209" stroke="#a34025" stroke-width="6"/>
+<text x="602" y="253" font-size="54" fill="#a34025" font-weight="400" text-anchor="start">Suspended</text>
+<text x="1556" y="253" font-size="51" fill="#465a62" font-weight="400" text-anchor="end">Local dates</text>
+<rect x="44" y="288" width="1512" height="3" fill="#192e38"/>
+<text x="44" y="342" font-size="50" fill="#465a62" font-weight="700" text-anchor="start">Place and service</text>
+<text x="634" y="342" font-size="50" fill="#465a62" font-weight="400" text-anchor="middle">1 Jan</text>
+<rect x="633" y="360" width="2" height="1482" fill="#adbabf"/>
+<text x="855" y="342" font-size="50" fill="#465a62" font-weight="400" text-anchor="middle">15 Jan</text>
+<rect x="854" y="360" width="2" height="1482" fill="#ccd3d2"/>
+<text x="1123" y="342" font-size="50" fill="#465a62" font-weight="400" text-anchor="middle">1 Feb</text>
+<rect x="1122" y="360" width="2" height="1482" fill="#adbabf"/>
+<text x="1343" y="342" font-size="50" fill="#465a62" font-weight="400" text-anchor="middle">15 Feb</text>
+<rect x="1342" y="360" width="2" height="1482" fill="#ccd3d2"/>
+<g data-id="fr-lyon-metro" data-status="confirmed">
+<title>TCL · Metro and funiculars · 2026-12-30 to 2026-12-31 · confirmed</title>
+<rect x="44" y="360" width="1512" height="2" fill="#ccd3d2"/>
+<text x="44" y="418" font-size="55" fill="#192e38" font-weight="400" text-anchor="start">Lyon · TCL</text>
+<rect x="610" y="379" width="16" height="40" fill="#15536c"/>
+<text x="651" y="418" font-size="54" fill="#15536c" font-weight="700" text-anchor="start" stroke="#faf9f5" stroke-width="10" paint-order="stroke">30–31 Dec</text>
+</g>
+<g data-id="pt-easyjet" data-status="confirmed">
+<title>easyJet · Portugal · 2026-12-30 to 2027-01-03 · confirmed</title>
+<rect x="44" y="438" width="1512" height="2" fill="#ccd3d2"/>
+<text x="44" y="496" font-size="55" fill="#192e38" font-weight="400" text-anchor="start">Portugal · easyJet</text>
+<rect x="610" y="457" width="63" height="40" fill="#15536c"/>
+<text x="698" y="496" font-size="54" fill="#15536c" font-weight="700" text-anchor="start" stroke="#faf9f5" stroke-width="10" paint-order="stroke">30 Dec–3 Jan</text>
+</g>
+<g data-id="fr-nice-transit" data-status="confirmed">
+<title>Lignes d’Azur · Trams and buses · 2026-12-31 to 2026-12-31 · confirmed</title>
+<rect x="44" y="516" width="1512" height="2" fill="#ccd3d2"/>
+<text x="44" y="574" font-size="55" fill="#192e38" font-weight="400" text-anchor="start">Nice · Lignes d’Azur</text>
+<rect x="610" y="535" width="16" height="40" fill="#15536c"/>
+<text x="651" y="574" font-size="54" fill="#15536c" font-weight="700" text-anchor="start" stroke="#faf9f5" stroke-width="10" paint-order="stroke">31 Dec</text>
+</g>
+<g data-id="gb-piccadilly-district" data-status="suspended">
+<title>London Underground · Piccadilly and District lines · 2026-12-31 to 2027-01-01 · suspended</title>
+<rect x="44" y="594" width="1512" height="2" fill="#ccd3d2"/>
+<text x="44" y="652" font-size="55" fill="#192e38" font-weight="400" text-anchor="start">London · TfL Tube</text>
+<rect x="612" y="615" width="28" height="36" fill="none" stroke="#a34025" stroke-width="5"/><path d="M602 659L650 607" stroke="#a34025" stroke-width="6"/>
+<text x="667" y="652" font-size="54" fill="#a34025" font-weight="700" text-anchor="start" stroke="#faf9f5" stroke-width="10" paint-order="stroke">31 Dec–1 Jan</text>
+</g>
+<g data-id="gb-tpe-dec31" data-status="confirmed">
+<title>TransPennine Express · TransPennine Express network · 2026-12-31 to 2026-12-31 · confirmed</title>
+<rect x="44" y="672" width="1512" height="2" fill="#ccd3d2"/>
+<text x="44" y="730" font-size="55" fill="#192e38" font-weight="400" text-anchor="start">UK · TransPennine</text>
+<rect x="610" y="691" width="16" height="40" fill="#15536c"/>
+<text x="651" y="730" font-size="54" fill="#15536c" font-weight="700" text-anchor="start" stroke="#faf9f5" stroke-width="10" paint-order="stroke">31 Dec</text>
+</g>
+<g data-id="pt-cp-drivers" data-status="confirmed">
+<title>Comboios de Portugal · Portugal · 2026-12-31 to 2027-01-01 · confirmed</title>
+<rect x="44" y="750" width="1512" height="2" fill="#ccd3d2"/>
+<text x="44" y="808" font-size="55" fill="#192e38" font-weight="400" text-anchor="start">Portugal · CP</text>
+<rect x="610" y="769" width="32" height="40" fill="#15536c"/>
+<text x="667" y="808" font-size="54" fill="#15536c" font-weight="700" text-anchor="start" stroke="#faf9f5" stroke-width="10" paint-order="stroke">31 Dec–1 Jan</text>
+</g>
+<g data-id="gb-tube-january" data-status="suspended">
+<title>London Underground · Tube drivers · 2027-01-04 to 2027-01-07 · suspended</title>
+<rect x="44" y="828" width="1512" height="2" fill="#ccd3d2"/>
+<text x="44" y="886" font-size="55" fill="#192e38" font-weight="400" text-anchor="start">London · TfL Tube</text>
+<rect x="675" y="849" width="59" height="36" fill="none" stroke="#a34025" stroke-width="5"/><path d="M665 893L744 841" stroke="#a34025" stroke-width="6"/>
+<text x="761" y="886" font-size="54" fill="#a34025" font-weight="700" text-anchor="start" stroke="#faf9f5" stroke-width="10" paint-order="stroke">4–7 Jan</text>
+</g>
+<g data-id="it-rfi-maintenance" data-status="confirmed">
+<title>RFI · Italy · 2027-01-10 to 2027-01-10 · confirmed</title>
+<rect x="44" y="906" width="1512" height="2" fill="#ccd3d2"/>
+<text x="44" y="964" font-size="55" fill="#192e38" font-weight="400" text-anchor="start">Italy · RFI</text>
+<rect x="768" y="925" width="15" height="40" fill="#15536c"/>
+<text x="808" y="964" font-size="54" fill="#15536c" font-weight="700" text-anchor="start" stroke="#faf9f5" stroke-width="10" paint-order="stroke">10 Jan</text>
+</g>
+<g data-id="it-enav" data-status="confirmed">
+<title>ENAV · Italy · 2027-01-15 to 2027-01-15 · confirmed</title>
+<rect x="44" y="984" width="1512" height="2" fill="#ccd3d2"/>
+<text x="44" y="1042" font-size="55" fill="#192e38" font-weight="400" text-anchor="start">Italy · ENAV</text>
+<rect x="847" y="1003" width="15" height="40" fill="#15536c"/>
+<text x="887" y="1042" font-size="54" fill="#15536c" font-weight="700" text-anchor="start" stroke="#faf9f5" stroke-width="10" paint-order="stroke">15 Jan</text>
+</g>
+<g data-id="it-rail-january" data-status="confirmed">
+<title>Rail operators · Italy · 2027-01-19 to 2027-01-20 · confirmed</title>
+<rect x="44" y="1062" width="1512" height="2" fill="#ccd3d2"/>
+<text x="44" y="1120" font-size="55" fill="#192e38" font-weight="400" text-anchor="start" textLength="535" lengthAdjust="spacingAndGlyphs">Italy · Rail operators</text>
+<rect x="910" y="1081" width="31" height="40" fill="#15536c"/>
+<text x="966" y="1120" font-size="54" fill="#15536c" font-weight="700" text-anchor="start" stroke="#faf9f5" stroke-width="10" paint-order="stroke">19–20 Jan</text>
+</g>
+<g data-id="it-local-january" data-status="announced">
+<title>Local public transport · Italy · 2027-01-20 to 2027-01-20 · announced</title>
+<rect x="44" y="1140" width="1512" height="2" fill="#ccd3d2"/>
+<text x="44" y="1198" font-size="55" fill="#192e38" font-weight="400" text-anchor="start">Italy · Local transit</text>
+<rect x="925" y="1159" width="16" height="40" fill="#15536c"/>
+<text x="966" y="1198" font-size="54" fill="#15536c" font-weight="700" text-anchor="start" stroke="#faf9f5" stroke-width="10" paint-order="stroke">20 Jan</text>
+</g>
+<g data-id="it-rfi-veneto" data-status="confirmed">
+<title>RFI · Veneto · 2027-01-22 to 2027-01-22 · confirmed</title>
+<rect x="44" y="1218" width="1512" height="2" fill="#ccd3d2"/>
+<text x="44" y="1276" font-size="55" fill="#192e38" font-weight="400" text-anchor="start">Italy · RFI Veneto</text>
+<rect x="957" y="1237" width="16" height="40" fill="#15536c"/>
+<text x="998" y="1276" font-size="54" fill="#15536c" font-weight="700" text-anchor="start" stroke="#faf9f5" stroke-width="10" paint-order="stroke">22 Jan</text>
+</g>
+<g data-id="it-rail-february" data-status="confirmed">
+<title>Rail operators · Italy · 2027-02-01 to 2027-02-01 · confirmed</title>
+<rect x="44" y="1296" width="1512" height="2" fill="#ccd3d2"/>
+<text x="44" y="1354" font-size="55" fill="#192e38" font-weight="400" text-anchor="start" textLength="535" lengthAdjust="spacingAndGlyphs">Italy · Rail operators</text>
+<rect x="1115" y="1315" width="15" height="40" fill="#15536c"/>
+<text x="1090" y="1354" font-size="54" fill="#15536c" font-weight="700" text-anchor="end" stroke="#faf9f5" stroke-width="10" paint-order="stroke">1 Feb</text>
+</g>
+<g data-id="it-local-february" data-status="announced">
+<title>Local public transport · Italy · 2027-02-02 to 2027-02-02 · announced</title>
+<rect x="44" y="1374" width="1512" height="2" fill="#ccd3d2"/>
+<text x="44" y="1432" font-size="55" fill="#192e38" font-weight="400" text-anchor="start">Italy · Local transit</text>
+<rect x="1130" y="1393" width="16" height="40" fill="#15536c"/>
+<text x="1105" y="1432" font-size="54" fill="#15536c" font-weight="700" text-anchor="end" stroke="#faf9f5" stroke-width="10" paint-order="stroke">2 Feb</text>
+</g>
+<g data-id="it-air-february" data-status="confirmed">
+<title>Air transport sector · Italy · 2027-02-03 to 2027-02-03 · confirmed</title>
+<rect x="44" y="1452" width="1512" height="2" fill="#ccd3d2"/>
+<text x="44" y="1510" font-size="55" fill="#192e38" font-weight="400" text-anchor="start">Italy · Aviation</text>
+<rect x="1146" y="1471" width="16" height="40" fill="#15536c"/>
+<text x="1121" y="1510" font-size="54" fill="#15536c" font-weight="700" text-anchor="end" stroke="#faf9f5" stroke-width="10" paint-order="stroke">3 Feb</text>
+</g>
+<g data-id="it-rfi-rome" data-status="confirmed">
+<title>RFI · Rome area · 2027-02-12 to 2027-02-12 · confirmed</title>
+<rect x="44" y="1530" width="1512" height="2" fill="#ccd3d2"/>
+<text x="44" y="1588" font-size="55" fill="#192e38" font-weight="400" text-anchor="start">Rome · RFI</text>
+<rect x="1288" y="1549" width="16" height="40" fill="#15536c"/>
+<text x="1263" y="1588" font-size="54" fill="#15536c" font-weight="700" text-anchor="end" stroke="#faf9f5" stroke-width="10" paint-order="stroke">12 Feb</text>
+</g>
+<g data-id="gb-tube-feb17" data-status="confirmed">
+<title>London Underground · Tube drivers · 2027-02-17 to 2027-02-18 · confirmed</title>
+<rect x="44" y="1608" width="1512" height="2" fill="#ccd3d2"/>
+<text x="44" y="1666" font-size="55" fill="#192e38" font-weight="400" text-anchor="start">London · TfL Tube</text>
+<rect x="1367" y="1627" width="31" height="40" fill="#15536c"/>
+<text x="1342" y="1666" font-size="54" fill="#15536c" font-weight="700" text-anchor="end" stroke="#faf9f5" stroke-width="10" paint-order="stroke">17–18 Feb</text>
+</g>
+<g data-id="gb-tube-feb23" data-status="confirmed">
+<title>London Underground · Tube drivers · 2027-02-23 to 2027-02-24 · confirmed</title>
+<rect x="44" y="1686" width="1512" height="2" fill="#ccd3d2"/>
+<text x="44" y="1744" font-size="55" fill="#192e38" font-weight="400" text-anchor="start">London · TfL Tube</text>
+<rect x="1461" y="1705" width="32" height="40" fill="#15536c"/>
+<text x="1436" y="1744" font-size="54" fill="#15536c" font-weight="700" text-anchor="end" stroke="#faf9f5" stroke-width="10" paint-order="stroke">23–24 Feb</text>
+</g>
+<g data-id="gb-tube-feb25" data-status="confirmed">
+<title>London Underground · Tube drivers · 2027-02-25 to 2027-02-26 · confirmed</title>
+<rect x="44" y="1764" width="1512" height="2" fill="#ccd3d2"/>
+<text x="44" y="1822" font-size="55" fill="#192e38" font-weight="400" text-anchor="start">London · TfL Tube</text>
+<rect x="1493" y="1783" width="31" height="40" fill="#15536c"/>
+<text x="1468" y="1822" font-size="54" fill="#15536c" font-weight="700" text-anchor="end" stroke="#faf9f5" stroke-width="10" paint-order="stroke">25–26 Feb</text>
+</g>
+<rect x="44" y="1842" width="1512" height="3" fill="#192e38"/>
+<text x="44" y="1912" font-size="50" fill="#465a62" font-weight="400" text-anchor="start">Strikes without an end date are omitted.</text>
+<text x="1556" y="1912" font-size="50" fill="#192e38" font-weight="700" text-anchor="end">Feivora eSIM</text>
+</svg>
