@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-31T16:34:00Z",
-  "notices": 52,
-  "strikes": 33,
-  "official": 19,
+  "updated": "2027-01-01T06:41:00Z",
+  "notices": 44,
+  "strikes": 29,
+  "official": 16,
   "entries": {
     "barcelona-plane-2027-01-01": {
       "start": "2027-01-01T00:00+01:00",
       "end": "2027-01-01T23:59+01:00",
-      "state": "announced",
+      "state": "confirmed",
       "off": false,
-      "checked_at": "2026-12-31T16:34:00Z",
+      "checked_at": "2027-01-01T01:01:00Z",
       "first_seen": "2026-12-25",
       "previous_dates": [],
       "sources": [],
@@ -18,10 +18,76 @@
     "barcelona-plane-2027-01-05": {
       "start": "2027-01-05T00:00+01:00",
       "end": "2027-01-07T23:59+01:00",
+      "state": "confirmed",
+      "off": false,
+      "checked_at": "2027-01-01T01:01:00Z",
+      "first_seen": "2026-12-25",
+      "previous_dates": [],
+      "sources": [],
+      "unknown": []
+    },
+    "bcn-metro-mwc-2027-02-15": {
+      "start": "2027-02-15T00:00+01:00",
+      "end": "2027-02-15T23:59+01:00",
       "state": "announced",
       "off": false,
-      "checked_at": "2026-12-31T16:34:00Z",
-      "first_seen": "2026-12-25",
+      "checked_at": "2027-01-01T06:33:00Z",
+      "first_seen": "2027-01-01",
+      "previous_dates": [],
+      "sources": [],
+      "unknown": []
+    },
+    "bcn-metro-mwc-2027-02-22": {
+      "start": "2027-02-22T00:00+01:00",
+      "end": "2027-02-22T23:59+01:00",
+      "state": "announced",
+      "off": false,
+      "checked_at": "2027-01-01T06:33:00Z",
+      "first_seen": "2027-01-01",
+      "previous_dates": [],
+      "sources": [],
+      "unknown": []
+    },
+    "bcn-metro-mwc-2027-03-01": {
+      "start": "2027-03-01T00:00+01:00",
+      "end": "2027-03-01T23:59+01:00",
+      "state": "announced",
+      "off": false,
+      "checked_at": "2027-01-01T06:33:00Z",
+      "first_seen": "2027-01-01",
+      "previous_dates": [],
+      "sources": [],
+      "unknown": []
+    },
+    "bcn-metro-mwc-2027-03-02": {
+      "start": "2027-03-02T00:00+01:00",
+      "end": "2027-03-02T23:59+01:00",
+      "state": "announced",
+      "off": false,
+      "checked_at": "2027-01-01T06:33:00Z",
+      "first_seen": "2027-01-01",
+      "previous_dates": [],
+      "sources": [],
+      "unknown": []
+    },
+    "bcn-metro-mwc-2027-03-03": {
+      "start": "2027-03-03T00:00+01:00",
+      "end": "2027-03-03T23:59+01:00",
+      "state": "announced",
+      "off": false,
+      "checked_at": "2027-01-01T06:33:00Z",
+      "first_seen": "2027-01-01",
+      "previous_dates": [],
+      "sources": [],
+      "unknown": []
+    },
+    "bcn-metro-mwc-2027-03-04": {
+      "start": "2027-03-04T00:00+01:00",
+      "end": "2027-03-04T23:59+01:00",
+      "state": "announced",
+      "off": false,
+      "checked_at": "2027-01-01T06:33:00Z",
+      "first_seen": "2027-01-01",
       "previous_dates": [],
       "sources": [],
       "unknown": []
@@ -31,7 +97,7 @@
       "end": "2027-01-09T23:59+01:00",
       "state": "announced",
       "off": false,
-      "checked_at": "2026-12-31T16:34:00Z",
+      "checked_at": "2027-01-01T06:33:00Z",
       "first_seen": "2026-12-25",
       "previous_dates": [],
       "sources": [],
@@ -42,7 +108,7 @@
       "end": null,
       "state": "confirmed",
       "off": false,
-      "checked_at": "2026-12-31T16:34:00Z",
+      "checked_at": "2027-01-01T06:33:00Z",
       "first_seen": "2026-12-25",
       "previous_dates": [],
       "sources": [
@@ -69,7 +135,7 @@
       "end": null,
       "state": "confirmed",
       "off": false,
-      "checked_at": "2026-12-31T16:34:00Z",
+      "checked_at": "2027-01-01T06:33:00Z",
       "first_seen": "2026-12-25",
       "previous_dates": [],
       "sources": [
@@ -108,7 +174,7 @@
       "end": "2027-01-04T23:59+01:00",
       "state": "announced",
       "off": false,
-      "checked_at": "2026-12-30T20:25:00Z",
+      "checked_at": "2026-12-31T17:14:00Z",
       "first_seen": "2026-12-26",
       "previous_dates": [],
       "sources": [],
@@ -158,7 +224,7 @@
       "end": "2027-01-03T23:59+00:00",
       "state": "confirmed",
       "off": false,
-      "checked_at": "2026-12-31T16:34:00Z",
+      "checked_at": "2027-01-01T06:33:00Z",
       "first_seen": "2026-12-25",
       "previous_dates": [],
       "sources": [
@@ -171,7 +237,7 @@
       "end": "2027-01-01T23:59+00:00",
       "state": "confirmed",
       "off": false,
-      "checked_at": "2026-12-31T06:32:00Z",
+      "checked_at": "2027-01-01T06:33:00Z",
       "first_seen": "2026-12-25",
       "previous_dates": [],
       "sources": [],
@@ -196,7 +262,7 @@
       "end": "2027-02-18T11:59+00:00",
       "state": "confirmed",
       "off": false,
-      "checked_at": "2026-12-31T06:38:00Z",
+      "checked_at": "2026-12-31T10:28:00Z",
       "first_seen": "2026-12-25",
       "previous_dates": [],
       "sources": [
@@ -209,7 +275,7 @@
       "end": "2027-02-24T11:59+00:00",
       "state": "confirmed",
       "off": false,
-      "checked_at": "2026-12-31T06:38:00Z",
+      "checked_at": "2026-12-31T10:28:00Z",
       "first_seen": "2026-12-25",
       "previous_dates": [],
       "sources": [
@@ -222,7 +288,7 @@
       "end": "2027-02-26T11:59+00:00",
       "state": "confirmed",
       "off": false,
-      "checked_at": "2026-12-31T06:38:00Z",
+      "checked_at": "2026-12-31T10:28:00Z",
       "first_seen": "2026-12-25",
       "previous_dates": [],
       "sources": [
@@ -248,7 +314,7 @@
       "end": "2027-01-31T23:59+01:00",
       "state": "announced",
       "off": false,
-      "checked_at": "2026-12-31T06:32:00Z",
+      "checked_at": "2026-12-31T20:25:00Z",
       "first_seen": "2026-12-29",
       "previous_dates": [
         "2027-01-01"
@@ -315,7 +381,7 @@
       "end": null,
       "state": "confirmed",
       "off": false,
-      "checked_at": "2026-12-31T06:32:00Z",
+      "checked_at": "2026-12-31T10:16:00Z",
       "first_seen": "2026-12-25",
       "previous_dates": [],
       "sources": [
@@ -328,7 +394,7 @@
       "end": "2027-01-01T23:59+01:00",
       "state": "announced",
       "off": false,
-      "checked_at": "2026-12-30T16:56:00Z",
+      "checked_at": "2027-01-01T04:14:00Z",
       "first_seen": "2026-12-31",
       "previous_dates": [],
       "sources": [],
@@ -396,7 +462,7 @@
       "end": "2027-01-02T04:00+00:00",
       "state": "confirmed",
       "off": false,
-      "checked_at": "2026-12-31T06:32:00Z",
+      "checked_at": "2027-01-01T06:33:00Z",
       "first_seen": "2026-12-25",
       "previous_dates": [],
       "sources": [
@@ -409,7 +475,7 @@
       "end": "2027-01-09T04:00+00:00",
       "state": "confirmed",
       "off": false,
-      "checked_at": "2026-12-31T06:32:00Z",
+      "checked_at": "2027-01-01T06:33:00Z",
       "first_seen": "2026-12-25",
       "previous_dates": [],
       "sources": [
@@ -436,7 +502,7 @@
       "end": "2027-02-02T23:59+01:00",
       "state": "announced",
       "off": false,
-      "checked_at": "2026-12-31T16:34:00Z",
+      "checked_at": "2026-12-31T20:49:00Z",
       "first_seen": "2026-12-26",
       "previous_dates": [],
       "sources": [
@@ -449,7 +515,7 @@
       "end": "2027-01-15T23:59+01:00",
       "state": "confirmed",
       "off": false,
-      "checked_at": "2026-12-31T09:03:00Z",
+      "checked_at": "2026-12-31T20:49:00Z",
       "first_seen": "2026-12-25",
       "previous_dates": [],
       "sources": [
@@ -464,7 +530,7 @@
       "end": "2027-02-03T14:00+01:00",
       "state": "confirmed",
       "off": false,
-      "checked_at": "2026-12-31T16:34:00Z",
+      "checked_at": "2026-12-31T20:49:00Z",
       "first_seen": "2026-12-26",
       "previous_dates": [],
       "sources": [
@@ -477,7 +543,7 @@
       "end": "2027-01-10T21:00+01:00",
       "state": "confirmed",
       "off": false,
-      "checked_at": "2026-12-31T16:34:00Z",
+      "checked_at": "2026-12-31T20:49:00Z",
       "first_seen": "2026-12-31",
       "previous_dates": [],
       "sources": [
@@ -507,7 +573,7 @@
       "end": "2027-01-20T20:59+01:00",
       "state": "confirmed",
       "off": false,
-      "checked_at": "2026-12-31T16:34:00Z",
+      "checked_at": "2026-12-31T20:49:00Z",
       "first_seen": "2026-12-25",
       "previous_dates": [],
       "sources": [
@@ -522,7 +588,7 @@
       "end": "2027-02-01T17:00+01:00",
       "state": "confirmed",
       "off": false,
-      "checked_at": "2026-12-31T16:34:00Z",
+      "checked_at": "2026-12-31T20:49:00Z",
       "first_seen": "2026-12-26",
       "previous_dates": [],
       "sources": [
@@ -535,7 +601,7 @@
       "end": "2027-02-12T16:59+01:00",
       "state": "confirmed",
       "off": false,
-      "checked_at": "2026-12-30T21:37:00Z",
+      "checked_at": "2026-12-31T20:49:00Z",
       "first_seen": "2026-12-26",
       "previous_dates": [],
       "sources": [
@@ -548,7 +614,7 @@
       "end": null,
       "state": "confirmed",
       "off": false,
-      "checked_at": "2026-12-31T16:34:00Z",
+      "checked_at": "2027-01-01T06:33:00Z",
       "first_seen": "2026-12-25",
       "previous_dates": [],
       "sources": [
@@ -561,7 +627,7 @@
       "end": null,
       "state": "announced",
       "off": false,
-      "checked_at": "2026-12-30T18:36:00Z",
+      "checked_at": "2027-01-01T00:01:00Z",
       "first_seen": "2026-12-29",
       "previous_dates": [],
       "sources": [],
@@ -570,12 +636,23 @@
         "www.fesmcugt.org#58d27f069e00aae3"
       ]
     },
+    "tgv-nord-jan": {
+      "start": "2027-01-02T00:00+01:00",
+      "end": "2027-01-03T23:59+01:00",
+      "state": "announced",
+      "off": false,
+      "checked_at": "2027-01-01T00:00:00Z",
+      "first_seen": "2027-01-01",
+      "previous_dates": [],
+      "sources": [],
+      "unknown": []
+    },
     "venice-train-2027-01-22": {
       "start": "2027-01-22T09:01+01:00",
       "end": "2027-01-22T17:00+01:00",
       "state": "confirmed",
       "off": false,
-      "checked_at": "2026-12-31T16:34:00Z",
+      "checked_at": "2026-12-31T20:49:00Z",
       "first_seen": "2026-12-25",
       "previous_dates": [],
       "sources": [

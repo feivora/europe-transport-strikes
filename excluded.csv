@@ -1,6 +1,12 @@
 id,first_seen,feed_start_date,source_check,reason,references
 barcelona-plane-2027-01-01,2026-12-25,2027-01-01,unverified,Barcelona airport security: conditional action reported by media.,
 barcelona-plane-2027-01-05,2026-12-25,2027-01-05,unverified,Barcelona airport security: conditional action reported by media.,
+bcn-metro-mwc-2027-02-15,2027-01-01,2027-02-15,unverified,"No eligible operator, regulator or government notice.",
+bcn-metro-mwc-2027-02-22,2027-01-01,2027-02-22,unverified,"No eligible operator, regulator or government notice.",
+bcn-metro-mwc-2027-03-01,2027-01-01,2027-03-01,unverified,"No eligible operator, regulator or government notice.",
+bcn-metro-mwc-2027-03-02,2027-01-01,2027-03-02,unverified,"No eligible operator, regulator or government notice.",
+bcn-metro-mwc-2027-03-03,2027-01-01,2027-03-03,unverified,"No eligible operator, regulator or government notice.",
+bcn-metro-mwc-2027-03-04,2027-01-01,2027-03-04,unverified,"No eligible operator, regulator or government notice.",
 brussels-plane-2026-12-22,2026-12-25,2026-12-22,unverified,Belgian air traffic control: unofficial report without a definite strike date.,
 charleroi-police,2026-12-25,2026-12-22,unverified,"Charleroi airport police action: media reports, no official strike confirmation.",www.lalibre.be#f6500140fb715ba5
 ligne-l-strike,2026-12-26,2027-01-04,unverified,"Paris Line L: media reports of a union call, no operator notice found.",
@@ -18,3 +24,4 @@ porto-metro-2026-12-31,2026-12-25,2026-12-31,unreachable,Metro do Porto returned
 porto-metro-2027-01-02,2026-12-25,2027-01-02,unreachable,Metro do Porto returned HTTP 500. No independent official confirmation found.,https://www.metrodoporto.pt/pages/630?news_id=667
 rome-train-2027-01-09,2026-12-31,2027-01-09,pending,"Known page, new notice. Check the event and add a review.",https://cgsse.it/calendario-scioperi?data_inizio=2027-01-01&data_fine=2027-01-31&attivo=1; https://scioperi.mit.gov.it/scioperi; https://www.trenitalia.com/it/informazioni/treni-garantiti-incasodisciopero.html
 spain-bus-strike,2026-12-29,,unverified,"Spanish road transport: unions and media, no official confirmation.",fsc.ccoo.es#94dde0578ab43ecc; www.fesmcugt.org#58d27f069e00aae3
+tgv-nord-jan,2027-01-01,2027-01-02,unverified,"No eligible operator, regulator or government notice.",

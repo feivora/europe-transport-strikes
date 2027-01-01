@@ -3,13 +3,13 @@
 CSV, JSON and calendar files of strikes on selected European trains, flights and city transport. Free to use in travel tools. Every entry links to the official notice.
 
 <!-- snapshot -->
-**24 entries in 5 countries** (France, Italy, Portugal, Spain, UK) as of 2026-12-31. Collection started on 25 December 2026. **This is not a complete list.**
+**24 entries in 5 countries** (France, Italy, Portugal, Spain, UK) as of 2027-01-01. Collection started on 25 December 2026. **This is not a complete list.**
 <!-- /snapshot -->
 
 Dates and status of listed strikes refresh twice a day. New strikes are added by hand after we check the official page.
 
 <!-- freshness -->
-Last strike check: **31 Dec 2026, 16:34 UTC**
+Last strike check: **1 Jan 2027, 06:33 UTC**
 <!-- /freshness -->
 
 <img src="chart.svg" width="590" alt="European transport strike dates by place and service. Filled bars show scheduled strikes and crossed outlines show suspensions. Strikes without an end date are omitted.">
@@ -21,11 +21,11 @@ Check with the operator before you travel.
 <!-- sample -->
 | Local dates | Confirmed strikes |
 | --- | --- |
-| 30–31 Dec | [Lyon · TCL](https://www.tcl.fr/information-voyageurs-mouvement-social) |
 | 30 Dec–3 Jan | [Portugal · easyJet](https://www.dgert.gov.pt/wp-content/uploads/2026/12/Despacho_conjunto-81_2026_-EasyJet_SNPVAC.pdf) |
-| 31 Dec | [Nice · Lignes d’Azur](https://www.lignesdazur.com/actualites/mouvement-social-adaptations-du-reseau-les-jeudi-31-decembre-et-vendredi-1er-janvier/) |
-| 31 Dec | [UK · TransPennine](https://www.tpexpress.co.uk/travel-updates/strike-action) |
 | 31 Dec–1 Jan | [Portugal · CP](https://www.cp.pt/pt/detalhe-aviso/greve-17dezembro-1janeiro) |
+| 10 Jan | [Italy · RFI](https://scioperi.mit.gov.it/scioperi) |
+| 15 Jan | [Italy · ENAV](https://scioperi.mit.gov.it/scioperi) |
+| 19–20 Jan | [Italy · Rail operators](https://scioperi.mit.gov.it/scioperi) |
 <!-- /sample -->
 
 [Download CSV](data/strikes.csv) · [JSON](data/strikes.json) · [Calendar](calendar/europe.ics) · [Source checks](SOURCES-CHECK.csv)
@@ -34,11 +34,11 @@ Check with the operator before you travel.
 <details>
 <summary>What changes on these services</summary>
 
-- **Lyon · TCL** — Intermittent gaps include noon to 14:00 on line A. Line C repairs are separate.
 - **Portugal · easyJet** — Cabin crew action spans five days. Minimum flights include routes serving Madeira.
-- **Nice · Lignes d’Azur** — Trams run a Sunday timetable and many buses a Saturday one. Lines 22, 52, 59, 68, 69 and EXP4 change from 07:00 to 08:00 and 16:00 to 17:00.
-- **UK · TransPennine Express** — Fewer trains run between Edinburgh and Manchester Airport. Services to Preston and Carlisle are limited.
 - **Portugal · Comboios de Portugal** — Drivers’ action may affect all CP services. The operator also flags spillover on adjacent days.
+- **Italy · RFI** — A 24-hour call covers infrastructure maintenance staff.
+- **Italy · ENAV** — A national 24-hour call covers air navigation staff.
+- **Italy · Rail operators** — National action covers rail companies across the overnight period.
 
 </details>
 <!-- /details -->
